@@ -56,6 +56,11 @@
       "source": "/voc",
       "destination": "/plant-operator-voc",
       "permanent": false
+    },
+    {
+      "source": "/courses/working-at-heights-foundation",
+      "destination": "/courses",
+      "permanent": true
     }
   ]
 }
